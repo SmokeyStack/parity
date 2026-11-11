@@ -1,0 +1,8 @@
+category: general
+introduced: "2020-07-29T11:00:00"
+implemented: "2026-08-04T11:46:00"
+title: Distortion Effects accessibility slider
+description: Controls how much the screen is distorted by the Nausea effect and Nether portals.
+source:
+  - https://www.minecraft.net/en-us/article/minecraft-1-16-2-pre-release-1
+  - https://feedback.minecraft.net/hc/en-us/articles/47787720931213-Minecraft-Bedrock-Edition-26-40

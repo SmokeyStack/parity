@@ -1,0 +1,8 @@
+category: general
+introduced: "2021-09-15T12:45:00"
+implemented: "2026-06-16T11:39:00"
+title: Option to hide lightning sky flashes
+description: The "Hide Sky Flashes" setting now also suppresses lightning sky flashes in the Overworld.
+source:
+  - https://www.minecraft.net/en-us/article/minecraft-snapshot-21w37a
+  - https://feedback.minecraft.net/hc/en-us/articles/46570672409997-Minecraft-Bedrock-Edition-26-30-Changelog-Chaos-Cubed
